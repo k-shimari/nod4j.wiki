@@ -20,7 +20,7 @@ This test fails on line 17 and the developer can get the following messages.
 java.lang.AssertionError: expected:<30> but was:<20>
         at testsample.getMaxTest.getMaxTest1(getMaxTest.java:17)
 ```
-But only this message, the developer cannot find where the defect is in the target method.
+But only this message, the developer has difficulty finding where the defect is in the target method.
 
 In this sample, we describe how to debug the problem by using our tool.
 
@@ -31,12 +31,18 @@ Apache Maven
 JDK 1.8
 ### Collect Execution Trace 
 
-
+To collect the execution trace, we execute the test.
 
 ```
 $ cd ./sample/demo/for_build
 $ mvn test
 ```
+
+The following is the test option written in `sample/demo/pom.xml`.
+```
+ -javaagent:"../../../selogger-0.2.1.jar=output=../selogger,size=64,e=junit/framework/,e=org/junit/,e=org/apache/maven,e=org/hamcrest"
+```
+The detail of these options is described at `https://github.com/takashi-ishio/selogger/tree/develop`.
 
 This test will fail.
 
@@ -69,24 +75,26 @@ java.lang.AssertionError: expected:<30> but was:<20>
 ...     
 ```
 
-
 You can find the execution trace in /path/to/sample/demo/selogger.
 
-(Our recorder options are written in pom.xml at line 20. (The detail is described at https://github.com/takashi-ishio/selogger/tree/v0.2.1))
+# Post Processor Usage
+## Convert in the Format of JSON
 
-## Post Processor Usage
-### Convert in the Format of JSON
-Run nod4j.jar, which is in the project root, to convert the execution trace in the format of JSON.
-
+To use the interactive view, we need to link the source code to the execution trace.
 ```
-$ java -jar nod4j.jar /path/to/sample/demo
+java -jar nod4j.jar sample/demo/for_build  sample/demo/selogger  src/main/frontend/src/assets/project/demo
 ```
+`nod4j.jar` locates in the project root. (or you can create executing `mvn package`)
 
-You can get `fileinfo.json` and `varinfo.json` at /path/to/sample/demo.
+The three arguments specify a source code directory, an execution trace directory, and an output directory, respectively.
+
+You can rename the output directory to the arbitrary one. (Edit xxx at `src/main/frontend/src/assets/project/xxx`)
+
+You can get `fileinfo.json` and `varinfo.json` in the output directory.
 
 `fileinfo.json` contains the information of source code.
 
-`varinfo.json` contains the information of values of variable.
+`varinfo.json` contains the information of values of the variable.
 
 
 # Viewer Generator Usage
@@ -99,16 +107,13 @@ You can get `fileinfo.json` and `varinfo.json` at /path/to/sample/demo.
 
 ## Getting started
 
-1. Run the commands below. You can check our sample.
+Run the following commands to install the packages.
 ```
 $ cd nod4j/src/main/frontend
 $ npm install
 ```
-
-
 ## Build and Run
-
-1. Locate `fileinfo.json` and `varinfo.json` at `frontend/src/assets/project/demo`
+Run the following commands to build the project and start the server.
 ```
 $ npm run build
 $ npm run server
@@ -116,16 +121,30 @@ $ npm run server
 
 ## Open your project
 
-1. Access localhost:8070
-1. Add <PROJECT_NAME> on the main page
+1. Access localhost:8070, then you can see our view.
+
+Figure Toppage1
+
+1. Add <PROJECT_NAME> on the main page. 
+
+Figure Toppage2
 
 # Viewer 
 ## Sample Overview 
-This README describes our sample.
 
-Please click `Demo`.
+Please click `demo`.
 
-`Demo` directory contains the Target Method (`src/sample/Main.java`) which gets the maximum number from given three numbers and its Test Method (`test/sample/getMaxTest.java`).
+Figure Toppage3
+
+
+`demo` project contains the Target Method (`src/sample/Main.java`) which gets the maximum number from given three numbers and its Test Method (`test/sample/getMaxTest.java`).
+
+You 
+
+Figure Toppage3
+
+
+
 
 You can see the trace about test execution in the Target Method.
 
