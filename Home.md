@@ -1,14 +1,21 @@
 # Welcome to the nod4j wiki!
 
-This page describes how to create and use our viewer on sample.
+This page describes how to create and use our viewer on our sample.
 
 If you want to know only how to use our viewer, jump <a href="#Viewer">Viewer</a>
+
+At first, if you want to try our sample, please clone this repository.
 
 # Trace Recorder Usage
 ## Pre-requirements
 Apache Maven 
 JDK 1.8
 ### Collect Execution Trace 
+
+In this sample, we debug the problem of the following method.
+
+
+
 ```
 $ cd ./sample/demo/for_build
 $ mvn test
@@ -18,15 +25,37 @@ This test will fail.
 
 If you can confirm the following message, our recorder can collect right information about the failing unit test.
 ```
-[ERROR] Failures:
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running testsample.getMaxTest
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.088 s <<< FAILURE! - in testsample.getMaxTest
+[ERROR] getMaxTest1(testsample.getMaxTest)  Time elapsed: 0.02 s  <<< FAILURE!
+java.lang.AssertionError: expected:<30> but was:<20>
+        at testsample.getMaxTest.getMaxTest1(getMaxTest.java:17)
+
+[INFO]
+[INFO] Results:
+[INFO]
+[ERROR] Failures: 
 [ERROR]   getMaxTest.getMaxTest1:17 expected:<30> but was:<20>
 [INFO]
 [ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0
+[INFO]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  5.047 s
+[INFO] Finished at: 2020-04-10T14:11:40+09:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:2.22.2:test (default-test) on project getmax: There are test failures.  
+...     
 ```
+
 
 You can find the execution trace in /path/to/sample/demo/selogger.
 
-(Our recorder options are written in pom.xml at line 20. (The detail is described at https://github.com/takashi-ishio/selogger/tree/v0.2))
+(Our recorder options are written in pom.xml at line 20. (The detail is described at https://github.com/takashi-ishio/selogger/tree/v0.2.1))
 
 ## Post Processor Usage
 ### Convert in the Format of JSON
