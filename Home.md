@@ -130,11 +130,10 @@ $ npm run server
 
 ![toppage2](https://user-images.githubusercontent.com/31942441/79064247-4036ae80-7ce2-11ea-975f-d05846c529f5.png)
 
-Please click `demo`.
+1. Please click `demo`.
 
 ![toppage3](https://user-images.githubusercontent.com/31942441/79064248-40cf4500-7ce2-11ea-8210-85783749012d.png)
 
-## Sample Overview 
 
 `demo` project contains the Target Method (`src/sample/Main.java`) and its test Method (`test/sample/getMaxTest.java`).
 
@@ -158,8 +157,11 @@ And you can also see the following view about the test method (`test/sample/getM
 
 
 1. The down arrow means the start point and the up arrow means the end point.
+
 1. This interactive view can filter the value based on the execution order of each instruction by setting the start and/or end point.
+
 1. You can check filter information at `TIMESTAMP FILTER` and delete filters by clicking buttons.
+
 1. If no values are contained in the variable during the filtered period, the highlighting of the variable is turned off.
 
 ## Debugging Scenario
@@ -169,6 +171,9 @@ This method contains a bug which leads to failing the test in getMaxTest.java at
 
 The bug can be fixed following steps:
 1. Hovering your mouse cursor on variable "max" at line 26, you can confirm the last value is "20".
+
 1. To filter the value, clicking on the left button of the sixth value at line 9 as a start point and the right button of the value "20" at line 26 as an end point.
+
 1. The highlighted variables show that the "max" was incorrectly assigned in line 12.
+
 1. We can fix this bug by changing the variable "num1" to "num2" in line 11.
