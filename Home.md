@@ -101,8 +101,8 @@ You can get `fileinfo.json` and `varinfo.json` in the output directory.
 
 ## Pre-requirements
 
-* Node.js (10.13.0)
-* npm (6.13.7)
+* Node.js (12.16.1 LTS)
+* npm (6.14.4)
 
 
 ## Getting started
@@ -117,39 +117,44 @@ Run the following commands to build the project and start the server.
 ```
 $ npm run build
 $ npm run server
+
 ```
 
+# Viewer 
 ## Open your project
 
 1. Access localhost:8070, then you can see our view.
-
-Figure Toppage1
+![toppage](https://user-images.githubusercontent.com/31942441/79064246-3f9e1800-7ce2-11ea-959e-e30076aa8422.png)
 
 1. Add <PROJECT_NAME> on the main page. 
 
-Figure Toppage2
-
-# Viewer 
-## Sample Overview 
+![toppage2](https://user-images.githubusercontent.com/31942441/79064247-4036ae80-7ce2-11ea-975f-d05846c529f5.png)
 
 Please click `demo`.
 
-Figure Toppage3
+![toppage3](https://user-images.githubusercontent.com/31942441/79064248-40cf4500-7ce2-11ea-8210-85783749012d.png)
+
+## Sample Overview 
 
 
 `demo` project contains the Target Method (`src/sample/Main.java`) which gets the maximum number from given three numbers and its Test Method (`test/sample/getMaxTest.java`).
 
 You 
 
-Figure Toppage3
+![directory1](https://user-images.githubusercontent.com/31942441/79064250-40cf4500-7ce2-11ea-924c-19299242a208.png)
 
 
+You can see our view about the Target Method.
+
+![view1](https://user-images.githubusercontent.com/31942441/79064245-3dd45480-7ce2-11ea-8a02-ede8b6c1afb8.png)
 
 
-You can see the trace about test execution in the Target Method.
 
 ## Viewer Usage
 1. You can find down and up arrows at the right side of each value in `src/sample/Main.java`.
+
+
+
 1. The down arrow means the start point and the up arrow means the end point.
 1. This interactive view can filter the value based on the execution order of each instruction by setting the start and/or end point.
 1. You can check filter information at `TIMESTAMP FILTER` and delete filters by clicking buttons.
