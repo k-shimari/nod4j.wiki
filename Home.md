@@ -136,17 +136,19 @@ Please click `demo`.
 
 ## Sample Overview 
 
+`demo` project contains the Target Method (`src/sample/Main.java`) and its test Method (`test/sample/getMaxTest.java`).
 
-`demo` project contains the Target Method (`src/sample/Main.java`) which gets the maximum number from given three numbers and its Test Method (`test/sample/getMaxTest.java`).
-
-You 
+Clicking the directory name, you can get into the directory.
 
 ![directory1](https://user-images.githubusercontent.com/31942441/79064250-40cf4500-7ce2-11ea-924c-19299242a208.png)
 
+And clicking the file name, you can open the view in another window.
 
-You can see our view about the Target Method.
+You can see the following view about the Target Method which gets the maximum number from given three numbers (`src/sample/Main.java`).
 
 ![view1](https://user-images.githubusercontent.com/31942441/79064245-3dd45480-7ce2-11ea-8a02-ede8b6c1afb8.png)
+
+And you can also see the following view about the test method (`test/sample/getMaxTest.java`).
 
 
 
