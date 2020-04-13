@@ -1,5 +1,3 @@
-# Welcome to the nod4j wiki!
-
 This page describes how to use our tool on the sample.
 
 If you want to know only how to use our viewer, jump <a href="#Viewer">Viewer</a>
