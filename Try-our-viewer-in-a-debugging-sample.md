@@ -141,7 +141,7 @@ Clicking the directory name, you can get into the directory.
 
 And clicking the file name, you can open the view in another window.
 
-You can see the following view about the Target Method which gets the maximum number from given three numbers (`src/sample/Main.java`).
+You can see the following view about the target Method which gets the maximum number from given three numbers (`src/sample/Main.java`).
 
 ![view1](https://user-images.githubusercontent.com/31942441/79064245-3dd45480-7ce2-11ea-8a02-ede8b6c1afb8.png)
 
