@@ -139,7 +139,7 @@ $ npm run server
 
 Clicking the directory name, you can get into the directory.
 
-![directory1](https://user-images.githubusercontent.com/31942441/79064250-40cf4500-7ce2-11ea-924c-19299242a208.png)
+![directory](https://user-images.githubusercontent.com/31942441/79100372-4b9cdf00-7da1-11ea-949a-461965db4ed1.png)
 
 And clicking the file name, you can open the view in another window.
 
@@ -149,6 +149,7 @@ You can see the following view about the Target Method which gets the maximum nu
 
 And you can also see the following view about the test method (`test/sample/getMaxTest.java`).
 
+![viewtest](https://user-images.githubusercontent.com/31942441/79100466-869f1280-7da1-11ea-8916-e1df1fdf77a2.png)
 
 
 ## Viewer Usage
@@ -173,6 +174,8 @@ The down arrow means the filtering start point and the up arrow means the filter
 The target method selects the maximum number from given three numbers.
 
 This method contains a bug which leads to failing the test in getMaxTest.java at line 17.
+
+![スライド3](https://user-images.githubusercontent.com/31942441/79100672-f9a88900-7da1-11ea-9337-bd17fffa2945.PNG)
 
 The bug can be fixed following steps:
 1. Hovering your mouse cursor on variable "max" at line 26, you can confirm the last value is "20".
