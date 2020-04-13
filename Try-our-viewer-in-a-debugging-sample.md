@@ -121,7 +121,7 @@ $ npm run server
 # Viewer 
 ## Open your project
 
-1. Access localhost:8070, then you can see our view.
+1. Access localhost:8070, then you can see our view. (If you want to try only the viewer, please access http://sel-nod3v.ics.es.osaka-u.ac.jp)
 ![toppage](https://user-images.githubusercontent.com/31942441/79064246-3f9e1800-7ce2-11ea-959e-e30076aa8422.png)
 
 1. Add <PROJECT_NAME> on the main page. 
