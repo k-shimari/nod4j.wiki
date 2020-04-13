@@ -121,14 +121,14 @@ $ npm run server
 # Viewer 
 ## Open your project
 
-1. Access localhost:8070, then you can see our view. (If you want to try only the viewer, please access http://sel-nod3v.ics.es.osaka-u.ac.jp)
+Access localhost:8070, then you can see our view. (If you want to try only the viewer, please access http://sel-nod3v.ics.es.osaka-u.ac.jp)
 ![toppage](https://user-images.githubusercontent.com/31942441/79064246-3f9e1800-7ce2-11ea-959e-e30076aa8422.png)
 
-1. Add <PROJECT_NAME> on the main page. 
+Add `demo` on the main page. 
 
 ![toppage2](https://user-images.githubusercontent.com/31942441/79064247-4036ae80-7ce2-11ea-975f-d05846c529f5.png)
 
-1. Please click `demo`.
+Please click `demo`.
 
 ![toppage3](https://user-images.githubusercontent.com/31942441/79064248-40cf4500-7ce2-11ea-8210-85783749012d.png)
 
@@ -168,7 +168,7 @@ The down arrow means the filtering start point and the up arrow means the filter
 
 1. You can check filter information at `TIMESTAMP FILTER` and delete filters by clicking buttons.
 
-1. If no values are contained in the variable during the filtered period, the highlighting of the variable is turned off.
+2. If no values are contained in the variable during the filtered period, the highlighting of the variable is turned off.
 
 ![スライド6](https://user-images.githubusercontent.com/31942441/79101647-f7dfc500-7da3-11ea-9e28-c00d1beac69a.PNG)
 
@@ -180,16 +180,17 @@ This method contains a bug which leads to failing the test in getMaxTest.java at
 ![スライド3](https://user-images.githubusercontent.com/31942441/79100672-f9a88900-7da1-11ea-9337-bd17fffa2945.PNG)
 
 The bug can be fixed following steps:
-1. Hovering your mouse cursor on variable "max" at line 26, you can confirm the last value is "20".
+
+  1. Hovering your mouse cursor on variable "max" at line 26, you can confirm the last value is "20".
 
 ![return](https://user-images.githubusercontent.com/31942441/79106240-13030280-7dad-11ea-8c50-9d6a28e18d09.png)
 
-1. To filter the value, clicking on the left arrow of the sixth value of "num1" at line 8 as a start point. You can see filtered failure execution.
+  2. To filter the value, clicking on the left arrow of the sixth value of "num1" at line 8 as a start point. You can see filtered failure execution.
 
 ![スライド5](https://user-images.githubusercontent.com/31942441/79101233-0ed1e780-7da3-11ea-8575-d5161cf2f068.PNG)
 
-1. The highlighted variables show that the "max" was incorrectly assigned in line 12.
+  3. The highlighted variables show that the "max" was incorrectly assigned in line 12.
 
 ![max](https://user-images.githubusercontent.com/31942441/79106466-89a00000-7dad-11ea-8179-ef5d565b27e6.png)
 
-1. We can fix this bug by changing the variable "num1" to "num2" in line 11.
+  4. We can fix this bug by changing the variable "num1" to "num2" in line 11.
