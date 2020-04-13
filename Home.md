@@ -153,22 +153,26 @@ And you can also see the following view about the test method (`test/sample/getM
 
 
 ## Viewer Usage
+
+Hovering your mouse cursor on the variable, you can see the values of the variable.
+
+![values](https://user-images.githubusercontent.com/31942441/79101097-d29e8700-7da2-11ea-8df0-05f2e103b429.png)
+
 You can find down and up arrows at the right side of each value in `src/sample/Main.java`.
 
 This interactive view can filter the value based on the execution order of each instruction.
 
 The down arrow means the filtering start point and the up arrow means the filtering end point.
 
-![value1](https://user-images.githubusercontent.com/31942441/79084208-79683080-7d6d-11ea-81a9-b942a1e3de43.png)
+![スライド4](https://user-images.githubusercontent.com/31942441/79101157-ef3abf00-7da2-11ea-8de8-a9010b6e2282.PNG)
+
+![スライド5](https://user-images.githubusercontent.com/31942441/79101233-0ed1e780-7da3-11ea-8575-d5161cf2f068.PNG)
 
 1. You can check filter information at `TIMESTAMP FILTER` and delete filters by clicking buttons.
 
 1. If no values are contained in the variable during the filtered period, the highlighting of the variable is turned off.
 
-![value2](https://user-images.githubusercontent.com/31942441/79084206-78370380-7d6d-11ea-8ca9-50c72715c169.png)
-
-
-
+![スライド5](https://user-images.githubusercontent.com/31942441/79101246-14c7c880-7da3-11ea-8190-1d8e83a6e69e.PNG)
 
 ## Debugging Scenario
 The target method selects the maximum number from given three numbers.
