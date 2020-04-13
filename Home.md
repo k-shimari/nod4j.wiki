@@ -172,7 +172,7 @@ The down arrow means the filtering start point and the up arrow means the filter
 
 1. If no values are contained in the variable during the filtered period, the highlighting of the variable is turned off.
 
-![スライド5](https://user-images.githubusercontent.com/31942441/79101246-14c7c880-7da3-11ea-8190-1d8e83a6e69e.PNG)
+![スライド6](https://user-images.githubusercontent.com/31942441/79101647-f7dfc500-7da3-11ea-9e28-c00d1beac69a.PNG)
 
 ## Debugging Scenario
 The target method selects the maximum number from given three numbers.
