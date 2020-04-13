@@ -154,11 +154,11 @@ And you can also see the following view about the test method (`test/sample/getM
 ## Viewer Usage
 You can find down and up arrows at the right side of each value in `src/sample/Main.java`.
 
-The down arrow means the start point and the up arrow means the end point.
+This interactive view can filter the value based on the execution order of each instruction.
+
+The down arrow means the filtering start point and the up arrow means the filtering end point.
 
 ![value1](https://user-images.githubusercontent.com/31942441/79084208-79683080-7d6d-11ea-81a9-b942a1e3de43.png)
-
-1. This interactive view can filter the value based on the execution order of each instruction by setting the start and/or end point.
 
 1. You can check filter information at `TIMESTAMP FILTER` and delete filters by clicking buttons.
 
