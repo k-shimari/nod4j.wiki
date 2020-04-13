@@ -184,8 +184,14 @@ This method contains a bug which leads to failing the test in getMaxTest.java at
 The bug can be fixed following steps:
 1. Hovering your mouse cursor on variable "max" at line 26, you can confirm the last value is "20".
 
-1. To filter the value, clicking on the left button of the sixth value at line 9 as a start point and the right button of the value "20" at line 26 as an end point.
+![return](https://user-images.githubusercontent.com/31942441/79106240-13030280-7dad-11ea-8c50-9d6a28e18d09.png)
+
+1. To filter the value, clicking on the left arrow of the sixth value of "num1" at line 8 as a start point. You can see filtered failure execution.
+
+![スライド5](https://user-images.githubusercontent.com/31942441/79101233-0ed1e780-7da3-11ea-8575-d5161cf2f068.PNG)
 
 1. The highlighted variables show that the "max" was incorrectly assigned in line 12.
+
+![max](https://user-images.githubusercontent.com/31942441/79106466-89a00000-7dad-11ea-8179-ef5d565b27e6.png)
 
 1. We can fix this bug by changing the variable "num1" to "num2" in line 11.
