@@ -13,7 +13,7 @@ This method fails when we execute the following test.
 
 ![test](https://user-images.githubusercontent.com/31942441/78965033-d928c680-7b36-11ea-8a27-00c0324f1c08.png)
 
-This test fails on line 17 and the developer can get the following messages.
+This test fails in line 17 and the developer can get the following messages.
 ```
 java.lang.AssertionError: expected:<30> but was:<20>
         at testsample.getMaxTest.getMaxTest1(getMaxTest.java:17)
