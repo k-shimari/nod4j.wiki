@@ -40,7 +40,7 @@ The following is the test option written in `sample/demo/pom.xml`.
 ```
  -javaagent:"../../../selogger-0.2.1.jar=output=../selogger,size=64,e=junit/framework/,e=org/junit/,e=org/apache/maven,e=org/hamcrest"
 ```
-The detail of these options is described at `https://github.com/takashi-ishio/selogger/tree/develop`.
+The detail of these options is described <a href="https://github.com/takashi-ishio/selogger/tree/develop">here<a>.
 
 This test will fail.
 
