@@ -25,8 +25,8 @@ In this sample, we describe how to debug the problem by using our tool.
 
 # Trace Recorder Usage
 ## Pre-requirements
-Apache Maven 
-JDK 1.8
+  * Apache Maven 
+  * JDK 1.8
 ### Collect Execution Trace 
 
 To collect the execution trace, we execute the test.
