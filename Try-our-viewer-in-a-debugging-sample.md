@@ -1,26 +1,27 @@
-This page describes how to use our tool on the sample.
+This page describes how to use our tool in the sample.
 
-If you want to know only how to use our viewer, jump <a href="#Viewer">Viewer</a>
+If you just want to know how to use our viewer, jump to the <a href="#Viewer">Viewer page</a>
 
-At first, if you want to try our sample, please clone this repository.
+If you want to try out our sample, clone this repository first.
 
 # The detail of debugging target
 
-In this sample, we debug the problem of the following method.
+In this sample, we debug the following method problem.
+
 ![target](https://user-images.githubusercontent.com/31942441/78965016-c910e700-7b36-11ea-94ab-89613b837429.png)
 
-This method fails when we execute the following test.
+This method will fail when the developer executes the following test.
 
 ![test](https://user-images.githubusercontent.com/31942441/78965033-d928c680-7b36-11ea-8a27-00c0324f1c08.png)
 
-This test fails in line 17 and the developer can get the following messages.
+This test fails on line 17 and the developer can confirm the following message.
 ```
 java.lang.AssertionError: expected:<30> but was:<20>
         at testsample.getMaxTest.getMaxTest1(getMaxTest.java:17)
 ```
-But only this message, the developer has difficulty finding where the defect is in the target method.
+However, this is the only message that it is difficult for the developer to find where the defect is.
 
-In this sample, we describe how to debug the problem by using our tool.
+This sample shows you how to debug the problem using our tool.
 
 
 # Trace Recorder Usage
@@ -29,7 +30,7 @@ In this sample, we describe how to debug the problem by using our tool.
   * JDK 1.8
 ### Collect Execution Trace 
 
-To collect the execution trace, we execute the test.
+We run the tests to collect the execution trace.
 
 ```
 $ cd ./sample/demo/for_build
@@ -42,9 +43,8 @@ The following is the test option written in `sample/demo/pom.xml`.
 ```
 The detail of these options is described <a href="https://github.com/takashi-ishio/selogger/tree/develop">here<a>.
 
-This test will fail.
-
-If you can confirm the following message, our recorder can collect right information about the failing unit test.
+This test will fail with the following message.
+It means that our recorder could collect the execution trace of the failed unit test.
 ```
 [INFO] -------------------------------------------------------
 [INFO]  T E S T S
@@ -73,16 +73,16 @@ java.lang.AssertionError: expected:<30> but was:<20>
 ...     
 ```
 
-You can find the execution trace in /path/to/sample/demo/selogger.
+We can find the execution trace in /path/to/sample/demo/selogger.
 
 # Post Processor Usage
 ## Convert in the Format of JSON
 
-To use the interactive view, we need to link the source code to the execution trace.
+To use the interactive view, you need to link the source code to the execution trace.
 ```
 java -jar nod4j.jar sample/demo/for_build  sample/demo/selogger  src/main/frontend/src/assets/project/demo
 ```
-`nod4j.jar` locates in the project root. (or you can create executing `mvn package`)
+`nod4j.jar` locates in the project root. (or you can create it by executing `mvn package`)
 
 The three arguments specify a source code directory, an execution trace directory, and an output directory, respectively.
 
@@ -122,22 +122,16 @@ $ npm run server
 ## Open your project
 
 Access localhost:8070, then you can see our view. (If you want to try only the viewer, please access http://sel-nod3v.ics.es.osaka-u.ac.jp)
-![toppage](https://user-images.githubusercontent.com/31942441/79064246-3f9e1800-7ce2-11ea-959e-e30076aa8422.png)
 
-Add `demo` on the main page. 
-
-![toppage2](https://user-images.githubusercontent.com/31942441/79064247-4036ae80-7ce2-11ea-975f-d05846c529f5.png)
+![toppage2](https://user-images.githubusercontent.com/31942441/98491528-79370180-2278-11eb-840f-e3a13d6d7661.png)
 
 Please click `demo`.
-
-![toppage3](https://user-images.githubusercontent.com/31942441/79064248-40cf4500-7ce2-11ea-8210-85783749012d.png)
-
 
 `demo` project contains the Target Method (`src/sample/Main.java`) and its test Method (`test/sample/getMaxTest.java`).
 
 Clicking the directory name, you can get into the directory.
 
-![directory](https://user-images.githubusercontent.com/31942441/79100372-4b9cdf00-7da1-11ea-949a-461965db4ed1.png)
+![directory](https://user-images.githubusercontent.com/31942441/98493316-81457000-227d-11eb-9d2d-e13651a9e8d3.png)
 
 And clicking the file name, you can open the view in another window.
 
