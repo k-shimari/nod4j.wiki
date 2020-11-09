@@ -19,7 +19,7 @@ This test fails on line 17 and the developer can confirm the following message.
 java.lang.AssertionError: expected:<30> but was:<20>
         at testsample.getMaxTest.getMaxTest1(getMaxTest.java:17)
 ```
-However, this is the only message that it is difficult for the developer to find where the defect is.
+However, this is the only message so it is difficult for the developer to find where the defect is.
 
 This sample shows you how to debug the problem using our tool.
 
@@ -160,7 +160,7 @@ The down arrow means the filtering start point and the up arrow means the filter
 
 ![スライド5](https://user-images.githubusercontent.com/31942441/98509172-13606f00-22a4-11eb-8a11-e927a37e1c0f.png)
 
-1. You can check filter information at `TIMESTAMP FILTER` and delete filters by clicking buttons.
+1. You can check filter information at `INSTRUCTION FILTER` and delete filters by clicking buttons.
 
 2. If no values are contained in the variable during the filtered period, the highlighting of the variable is turned off.
 
