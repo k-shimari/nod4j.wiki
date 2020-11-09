@@ -137,18 +137,18 @@ And clicking the file name, you can open the view in another window.
 
 You can see the following view about the target Method which gets the maximum number from given three numbers (`src/sample/Main.java`).
 
-![view1](https://user-images.githubusercontent.com/31942441/79064245-3dd45480-7ce2-11ea-8a02-ede8b6c1afb8.png)
+![view1](https://user-images.githubusercontent.com/31942441/98506233-5f101a00-229e-11eb-878e-31843fc2b4af.png)
 
 And you can also see the following view about the test method (`test/sample/getMaxTest.java`).
 
-![viewtest](https://user-images.githubusercontent.com/31942441/79100466-869f1280-7da1-11ea-8916-e1df1fdf77a2.png)
+![viewtest](https://user-images.githubusercontent.com/31942441/98506267-70f1bd00-229e-11eb-956a-578de3a175b6.png)
 
 
 ## Viewer Usage
 
 Hovering your mouse cursor on the variable, you can see the values of the variable.
 
-![values](https://user-images.githubusercontent.com/31942441/79101097-d29e8700-7da2-11ea-8df0-05f2e103b429.png)
+![values](https://user-images.githubusercontent.com/31942441/98508654-32123600-22a3-11eb-8b31-e5705fc26c26.PNG)
 
 You can find down and up arrows at the right side of each value in `src/sample/Main.java`.
 
@@ -156,35 +156,35 @@ This interactive view can filter the value based on the execution order of each 
 
 The down arrow means the filtering start point and the up arrow means the filtering end point.
 
-![スライド4](https://user-images.githubusercontent.com/31942441/79101157-ef3abf00-7da2-11ea-8de8-a9010b6e2282.PNG)
+![スライド4](https://user-images.githubusercontent.com/31942441/98508715-50783180-22a3-11eb-930f-e7cb10e56de5.PNG)
 
-![スライド5](https://user-images.githubusercontent.com/31942441/79101233-0ed1e780-7da3-11ea-8575-d5161cf2f068.PNG)
+![スライド5](https://user-images.githubusercontent.com/31942441/98508747-5e2db700-22a3-11eb-8daa-550d37c034d7.PNG)
 
 1. You can check filter information at `TIMESTAMP FILTER` and delete filters by clicking buttons.
 
 2. If no values are contained in the variable during the filtered period, the highlighting of the variable is turned off.
 
-![スライド6](https://user-images.githubusercontent.com/31942441/79101647-f7dfc500-7da3-11ea-9e28-c00d1beac69a.PNG)
+![スライド6](https://user-images.githubusercontent.com/31942441/98508770-68e84c00-22a3-11eb-8f79-509ce997375f.PNG)
 
 ## Debugging Scenario
 The target method selects the maximum number from given three numbers.
 
 This method contains a bug which leads to failing the test in getMaxTest.java at line 17.
 
-![スライド3](https://user-images.githubusercontent.com/31942441/79100672-f9a88900-7da1-11ea-9337-bd17fffa2945.PNG)
+![スライド3](https://user-images.githubusercontent.com/31942441/98508257-8a950380-22a2-11eb-9016-6a90f3b931a7.PNG)
 
 The bug can be fixed following steps:
 
   1. Hovering your mouse cursor on variable "max" at line 26, you can confirm the last value is "20".
 
-![return](https://user-images.githubusercontent.com/31942441/79106240-13030280-7dad-11ea-8c50-9d6a28e18d09.png)
+![return](https://user-images.githubusercontent.com/31942441/98508303-9d0f3d00-22a2-11eb-8713-f427ad04e486.png)
 
   2. To filter the value, clicking on the left arrow of the sixth value of "num1" at line 8 as a start point. You can see filtered failure execution.
 
-![スライド5](https://user-images.githubusercontent.com/31942441/79101233-0ed1e780-7da3-11ea-8575-d5161cf2f068.PNG)
+![スライド5](https://user-images.githubusercontent.com/31942441/98508747-5e2db700-22a3-11eb-8daa-550d37c034d7.PNG)
 
   3. The highlighted variables show that the "max" was incorrectly assigned in line 12.
 
-![max](https://user-images.githubusercontent.com/31942441/79106466-89a00000-7dad-11ea-8179-ef5d565b27e6.png)
+![max](https://user-images.githubusercontent.com/31942441/98508353-b0baa380-22a2-11eb-8025-be149ab16466.png)
 
   4. We can fix this bug by changing the variable "num1" to "num2" in line 11.
