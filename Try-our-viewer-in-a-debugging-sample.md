@@ -148,7 +148,7 @@ And you can also see the following view about the test method (`test/sample/getM
 
 Hovering your mouse cursor on the variable, you can see the values of the variable.
 
-![values](https://user-images.githubusercontent.com/31942441/98508654-32123600-22a3-11eb-8b31-e5705fc26c26.PNG)
+![values](https://user-images.githubusercontent.com/31942441/98509169-12c7d880-22a4-11eb-9bdf-fb0025890dd9.png)
 
 You can find down and up arrows at the right side of each value in `src/sample/Main.java`.
 
@@ -156,15 +156,15 @@ This interactive view can filter the value based on the execution order of each 
 
 The down arrow means the filtering start point and the up arrow means the filtering end point.
 
-![スライド4](https://user-images.githubusercontent.com/31942441/98508715-50783180-22a3-11eb-930f-e7cb10e56de5.PNG)
+![スライド4](https://user-images.githubusercontent.com/31942441/98509171-13606f00-22a4-11eb-8e93-298be296297e.png)
 
-![スライド5](https://user-images.githubusercontent.com/31942441/98508747-5e2db700-22a3-11eb-8daa-550d37c034d7.PNG)
+![スライド5](https://user-images.githubusercontent.com/31942441/98509172-13606f00-22a4-11eb-8a11-e927a37e1c0f.png)
 
 1. You can check filter information at `TIMESTAMP FILTER` and delete filters by clicking buttons.
 
 2. If no values are contained in the variable during the filtered period, the highlighting of the variable is turned off.
 
-![スライド6](https://user-images.githubusercontent.com/31942441/98508770-68e84c00-22a3-11eb-8f79-509ce997375f.PNG)
+![スライド6](https://user-images.githubusercontent.com/31942441/98509165-1196ab80-22a4-11eb-8038-ee0d1e74e1ff.png)
 
 ## Debugging Scenario
 The target method selects the maximum number from given three numbers.
@@ -181,7 +181,7 @@ The bug can be fixed following steps:
 
   2. To filter the value, clicking on the left arrow of the sixth value of "num1" at line 8 as a start point. You can see filtered failure execution.
 
-![スライド5](https://user-images.githubusercontent.com/31942441/98508747-5e2db700-22a3-11eb-8daa-550d37c034d7.PNG)
+![スライド5](https://user-images.githubusercontent.com/31942441/98509172-13606f00-22a4-11eb-8a11-e927a37e1c0f.png)
 
   3. The highlighted variables show that the "max" was incorrectly assigned in line 12.
 
