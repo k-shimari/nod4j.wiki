@@ -1,9 +1,12 @@
 This page describes how to use our tool in the sample.
 
-If you just want to know how to use our viewer, jump to the <a href="#Viewer">Viewer page</a>.
-(And, if you want to try only the viewer, please access http://sel-nod3v.ics.es.osaka-u.ac.jp)
+if you want to try only the viewer, please access http://sel-nod3v.ics.es.osaka-u.ac.jp.
+(And jump to the <a href="#Viewer">Viewer page</a>)
 
 If you want to try out our sample, clone this repository first.
+```
+$ git clone https://github.com/k-shimari/nod4j.git
+```
 
 # The detail of debugging target
 
