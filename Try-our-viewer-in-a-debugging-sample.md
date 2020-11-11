@@ -1,9 +1,9 @@
 This page describes how to use our tool in the sample.
 
-if you want to try only the viewer, please access http://sel-nod3v.ics.es.osaka-u.ac.jp.
+If you want to try out only the viewer, please access http://sel-nod3v.ics.es.osaka-u.ac.jp.
 (And jump to the <a href="#Viewer">Viewer page</a>)
 
-If you want to try out our sample, clone this repository first.
+Clone this repository first.
 ```
 $ git clone https://github.com/k-shimari/nod4j.git
 ```
@@ -34,7 +34,7 @@ This sample shows you how to debug the problem using our tool.
   * JDK 1.8
 ### Collect Execution Trace 
 
-We run the tests to collect the execution trace.
+Run the tests to collect the execution trace.
 
 ```
 $ cd ./sample/demo/for_build
