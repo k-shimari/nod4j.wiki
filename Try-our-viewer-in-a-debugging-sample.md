@@ -123,7 +123,7 @@ $ npm run server
 
 Access localhost:8070, then you can see our view. (If you want to try only the viewer, please access http://sel-nod3v.ics.es.osaka-u.ac.jp)
 
-![toppage2](https://user-images.githubusercontent.com/31942441/98491528-79370180-2278-11eb-840f-e3a13d6d7661.png)
+![toppage2](https://user-images.githubusercontent.com/31942441/98774366-36b72580-242e-11eb-9f97-86a8adfdd056.png)
 
 Please click `demo`.
 
