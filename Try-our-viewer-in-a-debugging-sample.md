@@ -166,7 +166,7 @@ The down arrow means the filtering start point and the up arrow means the filter
 
 ![スライド6](https://user-images.githubusercontent.com/31942441/98509165-1196ab80-22a4-11eb-8038-ee0d1e74e1ff.png)
 
-1. If you want to clear the current filter, click the _X_ button  on the filter.
+If you want to clear the current filter, click the _X_ button  on the filter.
 
 ## Debugging Scenario
 The target method selects the maximum number from given three numbers.
