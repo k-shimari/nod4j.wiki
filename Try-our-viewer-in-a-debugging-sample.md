@@ -107,7 +107,7 @@ You can get `fileinfo.json` and `varinfo.json` in the output directory.
 
 Run the following commands to install the packages.
 ```
-$ cd nod4j/src/main/frontend
+$ cd src/main/frontend
 $ npm install
 ```
 ## Build and Run
