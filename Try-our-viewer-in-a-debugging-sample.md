@@ -131,7 +131,7 @@ Please click `demo`.
 
 Clicking the directory name, you can get into the directory.
 
-![directory](https://user-images.githubusercontent.com/31942441/98493316-81457000-227d-11eb-9d2d-e13651a9e8d3.png)
+![directory](https://user-images.githubusercontent.com/31942441/98774478-66fec400-242e-11eb-9a77-8e9cb33a4b1d.png)
 
 And clicking the file name, you can open the view in another window.
 
