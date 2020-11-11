@@ -1,6 +1,7 @@
 This page describes how to use our tool in the sample.
 
-If you just want to know how to use our viewer, jump to the <a href="#Viewer">Viewer page</a>(And, if you want to try only the viewer, please access http://sel-nod3v.ics.es.osaka-u.ac.jp)
+If you just want to know how to use our viewer, jump to the <a href="#Viewer">Viewer page</a>
+(And, if you want to try only the viewer, please access http://sel-nod3v.ics.es.osaka-u.ac.jp)
 
 If you want to try out our sample, clone this repository first.
 
