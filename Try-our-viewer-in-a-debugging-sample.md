@@ -3,10 +3,26 @@ This page describes how to use our tool in the sample.
 If you want to try out only the viewer, please access http://sel-nod3v.ics.es.osaka-u.ac.jp.
 (And jump to the <a href="#Viewer">Viewer page</a>)
 
-Clone this repository first.
+## Requirements
+* JDK 1.8
+* Node.js (12.16.1 LTS)
+* npm (>= 6.14.4)
+* (for build jar files) Apache Maven (>= 3.5.4)
+
+## Setup 
+Clone our repository.
+
 ```
 $ git clone https://github.com/k-shimari/nod4j.git
 ```
+
+After cloning, prepare `nod4j.jar` and `selogger-0.2.1.jar` in this project root.
+
+* `nod4j.jar` is available on [releases](https://github.com/k-shimari/nod4j/releases) page.
+* `selogger-0.2.1.jar` is already included in this project root.
+
+If you want to build them by yourself, follow the next section.
+
 
 # The detail of debugging target
 
@@ -29,12 +45,6 @@ This sample shows you how to debug the problem using our tool.
 
 
 # Trace Recorder Usage
-## Pre-requirements
-  * Apache Maven 
-  * JDK 1.8
-
-
-
 
 ### Collect Execution Trace 
 
@@ -90,7 +100,7 @@ To use the interactive view, you need to link the source code to the execution t
 ```
 java -jar nod4j.jar sample/demo/for_build  sample/demo/selogger  src/main/frontend/src/assets/project/demo
 ```
-`nod4j.jar` locates in the project root. (or you can create it by executing `mvn package`)
+You can download or build `nod4j.jar`. (Build with maven: `mvn package`)
 
 The three arguments specify a source code directory, an execution trace directory, and an output directory, respectively.
 
@@ -104,8 +114,6 @@ You can get `fileinfo.json` and `varinfo.json` in the output directory.
 
 
 # Viewer Generator Usage
-
-
 
 ## Getting started
 
