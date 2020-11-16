@@ -55,8 +55,8 @@ Our tool comprises three components: trace recorder, post-processor, and interac
 Run the tests to collect the execution trace.
 
 ```
-$ cd ./sample/demo/for_build
-$ mvn test
+cd ./sample/demo/for_build
+mvn test
 ```
 
 The following is the test option written in `sample/demo/for_build/pom.xml`.
