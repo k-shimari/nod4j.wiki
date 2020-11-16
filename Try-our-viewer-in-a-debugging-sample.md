@@ -55,11 +55,11 @@ Our tool comprises three components: trace recorder, post-processor, and interac
 Run the tests to collect the execution trace.
 
 ```
-cd ./sample/demo/for_build
+cd <Project ROOT>/sample/demo/for_build
 mvn test
 ```
 
-The following is the test option written in `sample/demo/for_build/pom.xml`.
+The following is the test option written in `<Project ROOT>/sample/demo/for_build/pom.xml`.
 ```
  -javaagent:"../../../selogger-0.2.1.jar=output=../selogger,size=64,e=junit/framework/,e=org/junit/,e=org/apache/maven,e=org/hamcrest"
 ```
@@ -95,14 +95,14 @@ java.lang.AssertionError: expected:<30> but was:<20>
 ...     
 ```
 
-We can find the execution trace in /path/to/sample/demo/selogger.
+We can find the execution trace in <Project ROOT>/sample/demo/selogger.
 
 # Post Processor Usage
 ## Convert in the Format of JSON
 
 To use the interactive view, you need to link the source code to the execution trace.
 ```
-java -jar nod4j.jar sample/demo/for_build  sample/demo/selogger  src/main/frontend/src/assets/project/demo
+java -jar nod4j.jar <Project ROOT>/sample/demo/for_build  <Project ROOT>/sample/demo/selogger  <Project ROOT>/src/main/frontend/src/assets/project/demo
 ```
 You can download or build `nod4j.jar`. (Build with maven: `mvn package`)
 
