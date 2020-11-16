@@ -21,9 +21,6 @@ After cloning, prepare `nod4j.jar` and `selogger-0.2.1.jar` in this project root
 * `nod4j.jar` is available on [releases](https://github.com/k-shimari/nod4j/releases) page.
 * `selogger-0.2.1.jar` is already included in this project root.
 
-If you want to build them by yourself, follow the next section.
-
-
 # The detail of debugging target
 
 In this sample, we debug the following method problem.
