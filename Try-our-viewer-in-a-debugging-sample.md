@@ -108,7 +108,7 @@ You can download or build `nod4j.jar`. (Build with maven: `mvn package`)
 
 The three arguments specify a source code directory, an execution trace directory, and an output directory, respectively.
 
-You can rename the output directory to the arbitrary one. (Edit xxx at `src/main/frontend/src/assets/project/xxx`)
+You can rename the output directory to the arbitrary one. (Edit xxx at `<Project ROOT>/src/main/frontend/src/assets/project/xxx`)
 
 You can get `fileinfo.json` and `varinfo.json` in the output directory.
 
