@@ -127,7 +127,6 @@ Run the following commands to build the project and start the server.
 ```
 $ npm run build
 $ npm run server
-
 ```
 
 # Viewer 
