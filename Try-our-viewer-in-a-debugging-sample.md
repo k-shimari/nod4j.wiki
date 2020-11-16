@@ -40,6 +40,13 @@ However, this is the only message so it is difficult for the developer to find w
 
 This sample shows you how to debug the problem using our tool.
 
+# Usage 
+
+Our tool comprises three components: trace recorder, post-processor, and interactive view. 
+
+  * The **trace recorder** component records an execution trace of a Java program in storage. 
+  * The **post-processor** component links the recorded trace to the source files of the program. 
+  * The **interactive view** shows the source code contents annotated with trace information. 
 
 # Trace Recorder Usage
 
