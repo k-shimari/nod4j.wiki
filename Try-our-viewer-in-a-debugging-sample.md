@@ -32,6 +32,10 @@ This sample shows you how to debug the problem using our tool.
 ## Pre-requirements
   * Apache Maven 
   * JDK 1.8
+
+
+
+
 ### Collect Execution Trace 
 
 Run the tests to collect the execution trace.
@@ -101,10 +105,6 @@ You can get `fileinfo.json` and `varinfo.json` in the output directory.
 
 # Viewer Generator Usage
 
-## Pre-requirements
-
-* Node.js (12.16.1 LTS)
-* npm (6.14.4)
 
 
 ## Getting started
