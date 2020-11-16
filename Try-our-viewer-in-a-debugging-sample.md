@@ -95,7 +95,7 @@ java.lang.AssertionError: expected:<30> but was:<20>
 ...     
 ```
 
-We can find the execution trace in <Project ROOT>/sample/demo/selogger.
+We can find the execution trace in `<Project ROOT>/sample/demo/selogger`.
 
 # Post Processor Usage
 ## Convert in the Format of JSON
