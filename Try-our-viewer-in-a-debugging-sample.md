@@ -5,7 +5,7 @@ If you want to try out only the viewer, please access http://sel-nod3v.ics.es.os
 
 ## Requirements
 * JDK 1.8
-* Node.js (12.16.1 LTS)
+* Node.js (>=12.16.1 LTS)
 * npm (>= 6.14.4)
 * (for build jar files) Apache Maven (>= 3.5.4)
 
@@ -59,7 +59,7 @@ $ cd ./sample/demo/for_build
 $ mvn test
 ```
 
-The following is the test option written in `sample/demo/pom.xml`.
+The following is the test option written in `sample/demo/for_build/pom.xml`.
 ```
  -javaagent:"../../../selogger-0.2.1.jar=output=../selogger,size=64,e=junit/framework/,e=org/junit/,e=org/apache/maven,e=org/hamcrest"
 ```
