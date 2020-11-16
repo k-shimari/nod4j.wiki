@@ -5,7 +5,7 @@ If you want to try out only the viewer, please access http://sel-nod3v.ics.es.os
 
 ## Requirements
 * JDK 1.8
-* Node.js (>=12.16.1 LTS)
+* Node.js (>=10.13.0)
 * npm (>= 6.14.4)
 * (for build jar files) Apache Maven (>= 3.5.4)
 
