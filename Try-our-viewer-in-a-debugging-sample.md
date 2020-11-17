@@ -55,11 +55,11 @@ Our tool comprises three components: trace recorder, post-processor, and interac
 Run the tests to collect the execution trace.
 
 ```
-cd <Project ROOT>/sample/demo/for_build
+cd <PROJECT_ROOT>/sample/demo/for_build
 mvn test
 ```
 
-The following is the test option written in `<Project ROOT>/sample/demo/for_build/pom.xml`.
+The following is the test option written in `<PROJECT_ROOT>/sample/demo/for_build/pom.xml`.
 ```
  -javaagent:"../../../selogger-0.2.1.jar=output=../selogger,size=64,e=junit/framework/,e=org/junit/,e=org/apache/maven,e=org/hamcrest"
 ```
@@ -95,20 +95,20 @@ java.lang.AssertionError: expected:<30> but was:<20>
 ...     
 ```
 
-We can find the execution trace in `<Project ROOT>/sample/demo/selogger`.
+We can find the execution trace in `<PROJECT_ROOT>/sample/demo/selogger`.
 
 # Post Processor Usage
 ## Convert in the Format of JSON
 
 To use the interactive view, you need to link the source code to the execution trace.
 ```
-java -jar nod4j.jar <Project ROOT>/sample/demo/for_build  <Project ROOT>/sample/demo/selogger  <Project ROOT>/src/main/frontend/src/assets/project/demo
+java -jar nod4j.jar <PROJECT_ROOT>/sample/demo/for_build  <PROJECT_ROOT>/sample/demo/selogger  <PROJECT_ROOT>/src/main/frontend/src/assets/project/demo
 ```
 You can download or build `nod4j.jar`. (Build with maven: `mvn package`)
 
 The three arguments specify a source code directory, an execution trace directory, and an output directory, respectively.
 
-You can rename the output directory to the arbitrary one. (Edit xxx at `<Project ROOT>/src/main/frontend/src/assets/project/xxx`)
+You can rename the output directory to the arbitrary one. (Edit xxx at `<PROJECT_ROOT>/src/main/frontend/src/assets/project/xxx`)
 
 You can get `fileinfo.json` and `varinfo.json` in the output directory.
 
