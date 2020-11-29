@@ -16,10 +16,10 @@ Clone our repository.
 $ git clone https://github.com/k-shimari/nod4j.git
 ```
 
-After cloning, prepare `nod4j.jar` and `selogger-0.2.1.jar` in this project root.
+After cloning, prepare `nod4j.jar` and `selogger-0.2.2.jar` in this project root.
 
 * `nod4j.jar` is available on [releases](https://github.com/k-shimari/nod4j/releases) page.
-* `selogger-0.2.1.jar` is already included in this project root.
+* `selogger-0.2.2.jar` is already included in this project root.
 
 # The detail of debugging target
 
@@ -61,7 +61,7 @@ mvn test
 
 The following is the test option written in `<PROJECT_ROOT>/sample/demo/for_build/pom.xml`.
 ```
- -javaagent:"../../../selogger-0.2.1.jar=output=../selogger,size=64,e=junit/framework/,e=org/junit/,e=org/apache/maven,e=org/hamcrest"
+ -javaagent:"../../../selogger-0.2.2.jar=output=../selogger,size=64,e=junit/framework/,e=org/junit/,e=org/apache/maven,e=org/hamcrest"
 ```
 The detail of these options is described <a href="https://github.com/takashi-ishio/selogger/tree/develop">here<a>.
 
