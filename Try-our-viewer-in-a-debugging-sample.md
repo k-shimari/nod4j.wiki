@@ -5,7 +5,7 @@ If you want to try out only the viewer, please access http://sel-nod3v.ics.es.os
 
 ## Requirements
 * JDK 1.8
-* Node.js (>=10.13.0)
+* Node.js (12.16.1 LTS)
 * npm (>= 6.14.4)
 * (for build jar files) Apache Maven (>= 3.5.4)
 
@@ -16,10 +16,10 @@ Clone our repository.
 $ git clone https://github.com/k-shimari/nod4j.git
 ```
 
-After cloning, prepare `nod4j.jar` and `selogger-0.2.2.jar` in this project root.
+After cloning, prepare `nod4j.jar` and `selogger-0.2.3.jar` in this project root.
 
 * `nod4j.jar` is available on [releases](https://github.com/k-shimari/nod4j/releases) page.
-* `selogger-0.2.2.jar` is already included in this project root.
+* `selogger-0.2.3.jar` is already included in this project root.
 
 # The detail of debugging target
 
